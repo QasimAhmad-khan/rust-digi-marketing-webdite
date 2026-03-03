@@ -6,6 +6,7 @@ import { CollectionGrid } from "@/components/home/CollectionGrid"
 import { TechnologySection } from "@/components/home/TechnologySection"
 import { SocialProof } from "@/components/home/SocialProof"
 import { Newsletter } from "@/components/home/Newsletter"
+import { PopupCTA } from "@/components/ui/PopupCTA"
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <TechnologySection />
       <SocialProof />
       <Newsletter />
+      <PopupCTA />
     </div>
   )
 }

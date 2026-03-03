@@ -55,18 +55,18 @@ export function Header() {
         <header
             className={cn(
                 "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-                isScrolled ? "bg-background/80 backdrop-blur-md border-b border-border py-4" : "bg-transparent py-6"
+                isScrolled ? "bg-background/80 backdrop-blur-md border-b border-border py-4 text-foreground" : "bg-transparent py-6 text-white"
             )}
         >
             <div className="container mx-auto px-4 md:px-6 flex items-center justify-between relative">
                 {/* Logo */}
-                <Link href="/" className="text-2xl font-bold tracking-tighter text-foreground flex items-center gap-2 z-20">
+                <Link href="/" className="text-2xl font-bold tracking-tighter flex items-center gap-2 z-20">
                     <span className="text-gradient-earth">RUST</span>
                 </Link>
 
                 {/* Desktop Navigation */}
                 <nav className={cn(
-                    "hidden md:flex items-center gap-8 transition-opacity duration-200",
+                    "hidden md:flex items-center gap-8 transition-opacity duration-200 z-20",
                     isSearchOpen ? "opacity-0 pointer-events-none" : "opacity-100"
                 )}>
                     {navLinks.map((link) => (
